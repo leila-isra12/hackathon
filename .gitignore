@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+raw_reveals.jsonl
+scrape_state.json
+recon_*.json
+raw_pages.jsonl
+scrape.log
+site_js/
